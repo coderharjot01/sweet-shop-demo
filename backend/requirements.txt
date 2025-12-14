@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pytest
+httpx
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+# Co-authored-by: Antigravity <AI@users.noreply.github.com>
